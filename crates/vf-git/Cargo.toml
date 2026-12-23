@@ -12,7 +12,7 @@ publish.workspace = true
 vf-core.workspace = true
 vf-journal.workspace = true
 # libgit2 built into the binary; no network transports (no OpenSSL, no SSH).
-git2 = { version = "0.21", default-features = false, features = ["vendored-libgit2"] }
+git2 = { version = "0.22", default-features = false, features = ["vendored-libgit2"] }
 
 [dev-dependencies]
 vf-protocol.workspace = true
